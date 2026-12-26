@@ -1,7 +1,6 @@
 //! TMK+PDQF temporal pooling and little-endian TMK1 feature-vector files.
 //! The caller supplies 64×64 RGB frames resampled to 15 fps in display order.
 use crate::Rgb;
-use perceptual_pdq as pdq;
 use std::f64::consts::TAU;
 
 // Poullot parameters (beta = 32) from Meta's ThreatExchange tmk/cpp/algo/tmkfv.cpp.
