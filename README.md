@@ -4,7 +4,11 @@ Version 0.1.0
 
 TMK+PDQF video fingerprinting in Rust with binary TMK1 feature vectors.
 
-[**Benchmark results**](#performance) · **2.89× to 8.31× speedup** over the reference across 4 inputs. Rust used **65.42% to 87.96% less time** per call. All 4 outputs matched.
+| Reference | Median time saved | Speedup range | Rust faster | Exact matches |
+| --- | ---: | ---: | ---: | ---: |
+| ThreatExchange | **86.82%** | 2.89×–8.31× | 4/4 | 4/4 |
+
+Each case counts equally in the median. [See per-input timings and resource use](#performance).
 
 ## Usage
 
@@ -30,7 +34,7 @@ The first level averages the 256 raw PDQF coefficients per frame. The second lev
 
 ## Performance
 
-Times are medians per call. **Time vs. reference** shows the percentage of time saved or added. **Speedup** is reference time divided by Rust time. Values above 1× favor Rust.
+Times are medians per call. Time saved is the difference between the reference and Rust times divided by the reference time. Speedup is the reference time divided by the Rust time. Values above 1× favor Rust.
 
 ### `hash` vs. ThreatExchange
 
